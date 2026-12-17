@@ -2,6 +2,8 @@ readme.md
 
 # BOOKBridge
 
+
+A digital library for exchanging books.
 A platform for sharing books among students.
 
 ## About the Project
