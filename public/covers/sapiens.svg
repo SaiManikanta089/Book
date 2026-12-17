@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" role="img" aria-label="Sapiens book cover">
+  <rect width="320" height="440" rx="12" fill="#F4EDE2" />
+  <rect x="0" y="0" width="320" height="90" fill="#292524" />
+  <text x="160" y="54" text-anchor="middle" fill="#FAF7F2" font-family="sans-serif" font-size="12" letter-spacing="3.5">A BRIEF HISTORY OF HUMANKIND</text>
+  <circle cx="160" cy="200" r="66" fill="#D99B26" fill-opacity="0.22" />
+  <path d="M130 226 C135 170 185 170 190 226" fill="none" stroke="#9A3412" stroke-width="4" stroke-linecap="round" />
+  <circle cx="160" cy="154" r="18" fill="#9A3412" />
+  <text x="160" y="318" text-anchor="middle" fill="#1C1917" font-family="Georgia, serif" font-size="40" font-weight="700">Sapiens</text>
+  <text x="160" y="384" text-anchor="middle" fill="#57534E" font-family="sans-serif" font-size="12" letter-spacing="2.5">YUVAL NOAH HARARI</text>
+</svg>
