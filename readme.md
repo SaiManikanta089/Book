@@ -2,7 +2,7 @@ readme.md
 
 # BOOKBridge
 
-A collaborative book-sharing platform.
+A platform for sharing books among students.
 
 ## About the Project
 
@@ -14,4 +14,4 @@ This repository is maintained by a team of developers working together to improv
 
 - Developers work on separate Git branches.
 - Changes are committed and pushed to their respective branches.
-- Pull Requests are used to review changes before merging them into the main project.
+- Pull Requests are used to review changes before merging them into the main project
