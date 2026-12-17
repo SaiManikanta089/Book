@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 440" role="img" aria-label="Klara and the Sun book cover">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="440" rx="12" fill="#FFFBEB" />
+  <circle cx="160" cy="158" r="68" fill="url(#sun)" />
+  <rect x="86" y="138" width="148" height="100" fill="none" stroke="#1C1917" stroke-width="2" />
+  <line x1="160" y1="138" x2="160" y2="238" stroke="#1C1917" stroke-width="2" />
+  <line x1="86" y1="188" x2="234" y2="188" stroke="#1C1917" stroke-width="2" />
+  <text x="160" y="308" text-anchor="middle" fill="#1C1917" font-family="Georgia, serif" font-size="25" font-weight="700">Klara and</text>
+  <text x="160" y="338" text-anchor="middle" fill="#C2593F" font-family="Georgia, serif" font-size="25" font-weight="700">the Sun</text>
+  <text x="160" y="388" text-anchor="middle" fill="#57534E" font-family="sans-serif" font-size="12" letter-spacing="2.5">KAZUO ISHIGURO</text>
+</svg>
