@@ -2,7 +2,7 @@ readme.md
 
 # BOOKBridge
 
-A collaborative book-sharing platform.
+A digital library for exchanging books.
 
 ## About the Project
 
